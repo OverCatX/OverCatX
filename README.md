@@ -1,30 +1,29 @@
-<!-- <h1 align="center">Hi 👋, I'm Classic <img height="40" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"></h1> -->
-<!-- <h3 align="center">A passionate Full-stack Developer</h3> -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Bhumipat Kusalatham. Software Engineering, Kasetsart University.">
+</picture>
 
-* Name: Bhumipat Kusalatham
-* 🌍 I'm based in Thailand
-* 🧠 I’m currently learning **NodeJs, React, NextJs, SpringBoot**
-* ✉️ How to reach me: [bhumipatwnt@gmail.com](mailto:bhumipatwnt@gmail.com)
+<br>
 
+<p align="center">
+  <a href="mailto:bhumipatwnt@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="28" alt="bhumipatwnt@gmail.com"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/lauro_brant-1/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="28" alt="LinkedIn"></picture></a>
 </p>
-<!--- trophy (start) -->
-<!-- <div align=left>
-  <a href="https://github.com/ryo-ma/github-profile-trophy" title="Go to Source">
-      <img align="center" width=84% src="https://github-profile-trophy.vercel.app/?username=1010nishant&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="TROPHY" />
-    </a>
-</div> -->
-<!--- trophy (start) -->
 
-<h3 align="left">Connect with me:</h3>
-<div align="left">
+### 👋 About me
 
-[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lauro_brant-1/)
-[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhumipatwnt@gmail.com)
-  
-</div>
+- Software and Knowledge Engineering student at Kasetsart University
+- Mostly on the backend: APIs, data pipelines, and putting LLMs into real products
+- Into making backends scale: caching, message queues, horizontal scaling and load testing
+- Interested in backend & distributed systems, AI & LLM applications, and systems & security
 
-<h3 align="left">Languages and Tools:</h3>
+### 🛠️ Stack
 
-<p align= "left">
-  <img height= "150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OverCatX&theme=react&layout=compact" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, Java. Frameworks: Node.js, NestJS, Express, Spring Boot, FastAPI, Django, React, Next.js, Tailwind CSS. Data and infra: PostgreSQL, MongoDB, Redis, Prisma, Docker, Google Cloud, Linux, Grafana, k6.">
+</picture>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg"><img src="assets/stats/streak-light.svg" width="100%" alt="Contribution streak"></picture>
