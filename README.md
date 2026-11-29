@@ -6,7 +6,7 @@
 <br>
 
 <p align="center">
-  <a href="mailto:bhumipatwnt@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="28" alt="bhumipatwnt@gmail.com"></picture></a>&nbsp;
+  <a href="mailto:bhumipatwnt@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="28" alt="Email"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/lauro_brant-1/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="28" alt="LinkedIn"></picture></a>
 </p>
 
