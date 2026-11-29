@@ -26,4 +26,6 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg"><img src="assets/stats/streak-light.svg" width="100%" alt="Contribution streak"></picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg"><img src="assets/stats/streak-light.svg" width="72%" alt="Contribution streak"></picture>
+</p>
